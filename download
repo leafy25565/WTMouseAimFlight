@@ -1,0 +1,9 @@
+# Never commit KSP's own files
+Assembly-CSharp*.dll
+UnityEngine*.dll
+Managed/
+# Personal settings and build leftovers
+PluginData/
+bin/
+obj/
+.vs/
